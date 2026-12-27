@@ -861,3 +861,30 @@ html { scroll-padding-top: 96px; }
 .proto { overflow-x: auto; overflow-y: hidden; border-radius: 0 0 16px 0; -webkit-overflow-scrolling: touch; }
 .proto__stage { position: relative; }
 .proto__frame { position: absolute; left: 0; top: 0; border: 0; transform-origin: 0 0; background: #f6f6f8; }
+
+
+/* Robot case study: study-needs table and four-condition tiles */
+.build-table{width:100%;margin:32px 0 0;border-collapse:collapse;border-top:1px solid var(--red);font-size:17px;line-height:1.55;color:var(--text)}
+.build-table th[scope=col]{padding:18px 0 14px;font-size:15px;font-weight:400;letter-spacing:.03em;text-align:left;color:var(--red-text)}
+.build-table tbody th,.build-table td{padding:22px 0;vertical-align:top;text-align:left;border-top:1px solid var(--line)}
+.build-table tbody th{width:42%;font-weight:700;padding-right:64px;position:relative}
+.build-table tbody th::after{content:"→";position:absolute;right:22px;top:22px;font-weight:400;color:var(--red-text)}
+.build-table__note{display:block;margin-top:8px;font-size:15px;color:var(--text-soft)}
+.conditions{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.conditions__pic{background:#eeeeef;border-radius:0 0 16px 0;aspect-ratio:1/1;display:block;width:100%}
+.conditions__name{margin:16px 0 4px;font-size:17px;font-weight:700;line-height:1.4;color:var(--text)}
+.conditions__see{margin:0;font-size:15px;line-height:1.55;color:var(--text-soft)}
+.conditions__pic *{vector-effect:non-scaling-stroke}
+@media(max-width:800px){
+ .conditions{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}
+ .build-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .build-table,.build-table tbody,.build-table tr,.build-table th,.build-table td{display:block;width:auto!important}
+ .build-table tr{border-top:1px solid var(--line);padding:20px 0}
+.build-table tr:first-child{border-top:0}
+ .build-table tbody th,.build-table td{border:0;padding:0}
+.build-table tbody th::after{content:none}
+ .build-table tbody th::before,.build-table td::before{display:block;margin-bottom:4px;font-size:14px;font-weight:400;letter-spacing:.03em;color:var(--red-text)}
+ .build-table tbody th::before{content:"what the study needed"}
+.build-table td::before{content:"→ what the build needed to do"}
+.build-table td{margin-top:14px}
+}

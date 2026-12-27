@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=2">
 </head>
 <body>
 
@@ -59,9 +59,9 @@
         <ul class="toc__list">
           <li><a href="#status">in progress</a></li>
           <li><a href="#context">context</a></li>
-          <li><a href="#build">shaped the build</a></li>
-          <li><a href="#researcher">only researcher</a></li>
-          <li><a href="#methods">methods</a></li>
+          <li><a href="#literature">literature review</a></li>
+          <li><a href="#build">my role</a></li>
+          <li><a href="#methods">study design</a></li>
           <li><a href="#next">what’s next</a></li>
           <li><a href="#contribution">contribution</a></li>
         </ul>
@@ -73,98 +73,124 @@
         <section class="cs__section" id="status">
           <div class="callout callout--red callout--tint callout--wide">
             <p class="cs__p"><strong>This study is in progress</strong></p>
-            <p class="cs__p"><em>Our pilot is planned for late October 2026, so there are no findings yet. This case study covers the question, how we built the robot and designed the study, and what I have learned working on the team so far. Everything about the study design is the current plan and may change.</em></p>
+            <p class="cs__p"><em>There are no findings here yet. This case study covers the question, how we built the robot and designed the study, and what I have learned working on the team so far.</em></p>
           </div>
 
         </section>
 
-        <!-- context -->
+        <!-- context and goal -->
         <section class="cs__section" id="context">
           <p class="cs__eyebrow">context</p>
-          <p class="cs__p">More and more musicians perform together remotely, but remote duets have a problem. Sound travels with almost no delay but video doesn’t. Video lags, and there’s no good fix yet.</p>
-          <p class="cs__p">That matters because musicians don’t rely only on sound. Visual communication is how they share rhythm and timing, emotion, and a sense of connection, all of which make a performance good.</p>
-          <p class="cs__p">So if video can’t keep up, can a different kind of visual display give remote musicians what they need?</p>
+          <p class="cs__p">Musicians today increasingly play and record together without sharing a room, but remote collaboration often impacts synchronization, and the artistic connection and expression of playing side by side is lost. This is why our team built an interactive robot that mirrors a remote partner’s body movements and could bring those visual cues back in physical form.</p>
 
           <p class="cs__eyebrow cs__eyebrow--next">goal</p>
           <div class="callout callout--red callout--tint callout--center callout--wide callout--after-label">
-            <p class="statement__text">Test whether a robot that mirrors a remote partner's movements helps musicians perform a duet together, compared with audio alone, live video, and an on-screen animation.</p>
+            <p class="statement__text">Test how a robot that mirrors a remote partner's movements compares with audio only, live video of the partner, and an on-screen animation of the robot in supporting remote duets.</p>
           </div>
-          <p class="cs__p">We are looking at specific key measures, including synchronization, presence, social connectedness, and overall performance.</p>
+          <p class="cs__p">Our team measured synchronization of clapping (from motion capture), and participants' ratings of performance quality, timing, presence, social connection, enjoyment, and whether they would use the setup again.</p>
 
           <p class="cs__eyebrow cs__eyebrow--next">hypothesis</p>
-          <p class="cs__p">Based on the research literature, we expect the robot to be the best display for supporting remote music collaboration. This is a hypothesis we have not tested yet.</p>
+          <p class="cs__p">Based on the research literature, we expected the robot to be the best display for supporting remote music collaboration.</p>
 
           <p class="cs__eyebrow cs__eyebrow--next">key research questions</p>
+          <p class="cs__p">How does a robot that mirrors a remote partner's clapping compare with audio only, live video, and an on-screen animation in supporting remote duets? Specifically:</p>
           <ul class="cs__list">
-            <li>Does a robot display help remote musicians play in time with each other?</li>
-            <li>Does it make them feel more present with, and connected to, their partner?</li>
-            <li>Does it improve how the performance feels and how well it goes?</li>
-            <li>How does it compare with three conditions: audio only, live video and with an on-screen animation?</li>
+            <li>Whether the two musicians play in time (measured and perceived)</li>
+            <li>How present and connected musicians feel</li>
+            <li>How they rate the performance, how much they enjoy it, and whether they would use the setup again</li>
           </ul>
         </section>
 
-        <!-- how research shaped the build -->
+        <!-- literature review -->
+        <section class="cs__section" id="literature">
+          <p class="cs__eyebrow">literature review</p>
+          <p class="cs__p">I conducted an extensive literature review so that the study design and robot arms would rest on existing research.</p>
+          <p class="cs__p">Findings from the research literature were important for defining the question of what makes a good duet because that ultimately is how we chose what to measure: synchronization, perceived performance quality, social connectedness, and related experience measures.</p>
+        </section>
+
+        <!-- my role and how research shaped the build -->
         <section class="cs__section" id="build">
-          <p class="cs__eyebrow">how research shaped the build</p>
-          <p class="cs__p">I joined the team to bring a research perspective. At first my work was project management and literature review. That review turned out to shape much of what came next: the study design, the survey, and the prototype of the robot's arms.</p>
-          <p class="cs__p">I built the arms with a performance arts technology student, then iterated with engineering and robotics students until the design worked and met our research goals.</p>
-          <p class="cs__p">One design decision where research mattered: the team wondered whether realistic, human-looking hands would work better for participants. The literature review I conducted showed an anthropomorphic design would not support our study goals.</p>
+          <p class="cs__eyebrow">my role and how research shaped the build</p>
+          <p class="cs__p">I was the only researcher on a team of engineers, roboticists, and musicians. My role concentrated on different areas across the lifecycle of the project.</p>
+          <p class="cs__p">For the physical prototyping, I worked alongside an engineering and robotics student on the robot arm design. Early iterations of the robot arms included complex folding, flower-like forms before we eventually moved to a much simpler design: two flat panels that clap.</p>
+          <p class="cs__p">Throughout that process, it became important to understand what the engineering requirements were:</p>
+          <ul class="cs__list">
+            <li>To keep the motion capture data accurate, the prototype had to be flutter-free, so that the markers recorded its intended motion rather than the vibration of the material.</li>
+            <li>The display had to show the movement of a clap itself, and a butterfly-like form was not a close enough representation of a real clap, so we wanted the arms to capture the key movements of clapping.</li>
+            <li>The panels were also easier for the roboticists to attach motors to on 3D-printed arms, so the simplified clapping design fit what they were building.</li>
+          </ul>
+          <p class="cs__p">We also kept the arms abstract instead of human-like because, according to the literature review I conducted, human-looking forms can feel eerie and distracting.</p>
+          <p class="cs__p">This type of negotiation and collaboration to meet requirements was also true for planning the study and other aspects of the robot build. For example:</p>
+          <table class="build-table">
+            <thead>
+              <tr><th scope="col">what the study needed</th><th scope="col">what the build needed to do</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Show the partner's actual clapping, not a fixed rhythm</th>
+                <td>Map motion-capture data to the motors in real time</td>
+              </tr>
+              <tr>
+                <th scope="row">Make the clap readable</th>
+                <td>Motors fast enough for full open-close cycles at the study tempo</td>
+              </tr>
+              <tr>
+                <th scope="row">Represent human clapping movements abstractly, not anthropomorphic</th>
+                <td>Simple 3D-printed panels and arms, with no hand-like parts</td>
+              </tr>
+              <tr>
+                <th scope="row">Add no stray sound that could disturb the data</th>
+                <td>Quiet motors<span class="build-table__note">This was a limitation of the design. We ultimately used soundproof headphones for the participant and our team member, Evan.</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Behave the same for every participant</th>
+                <td>Repeatable calibration, stable through a 45-minute session<span class="build-table__note">Before each session, we took five minutes to capture each person’s maximum clap length, so the robot accurately portrayed one partner’s clap to the other.</span></td>
+              </tr>
+            </tbody>
+          </table>
         </section>
 
-        <!-- being the only researcher in the room -->
-        <section class="cs__section" id="researcher">
-          <p class="cs__eyebrow">being the only researcher in the room</p>
-          <p class="cs__p">I was the only researcher on a team of engineers, roboticists, and musicians, in fields I knew little about. Two things made that workable.</p>
-          <p class="cs__p"><strong>Asking questions.</strong> I took on note-taking and keeping the team on track, which gave me a reason to ask questions in every meeting. I also recorded our meetings and used Claude to give me short summaries of the technical information I didn’t understand, then brought my follow-up questions to the next meeting. By the time I was asked to help build the robot’s arms, I understood how the robot worked well enough to say yes, even though my prototyping experience stopped at Figma. I built the arms with a performance arts technology student, then iterated on the design with engineering and robotics students to meet the technical requirements.</p>
-          <p class="cs__p"><strong>Translating research for the team:</strong> When we designed the survey, I felt comfortable establishing the measures and operationalizing them into questions based on the research literature I had reviewed. When teammates asked why we were wording a question a certain way, I explained what the research said, why it said it, and what it meant for the decision, in plain terms that worked for engineers, roboticists, and musicians alike. This is something I had to learn how to do. In the end, their questions made the survey clearer, and I took the same approach into the other research decisions, including the study design. That approach made me a better cross-functional collaborator.</p>
-        </section>
-
-        <!-- methods -->
+        <!-- study design and measures -->
         <section class="cs__section" id="methods">
-          <p class="cs__eyebrow">research methods: within-subjects experiment (planned)</p>
-          <p class="cs__p">For our study, we are aiming to recruit 20 musicians. Participants get up to five minutes to practice a clapping score when they first arrive, and the whole session takes about 45 minutes.</p>
-          <div class="callout callout--red callout--tint callout--center callout--wide">
-            <p class="statement__text">Participants will perform the same clapping duet four times with a study team member, Evan, who plays the second part at the same time. They will be in separate rooms.</p>
-          </div>
-          <p class="cs__p">The separate rooms are simulated with a partition, and they will hear each other through headphones. Each time, they perform they will see something different:</p>
-          <ul class="cs__list">
-            <li>Audio only</li>
-            <li>Audio and live video of the co-performer</li>
-            <li>Audio and an on-screen animation of the co-performer's clapping</li>
-            <li>Audio and the robot mirroring the co-performer's clapping</li>
+          <p class="cs__eyebrow">study design</p>
+          <p class="cs__p">The study was a within-subjects experiment with 24 music students from the University of Michigan School of Music, Theatre &amp; Dance. Each session took about 45 minutes.</p>
+          <p class="cs__p">Each participant performed the same clapping duet four times with a study team member, who played the second part. They were in the same room, separated by a partition to simulate being apart. Everyone played the same piece at the same tempo. The order of conditions was counterbalanced with a balanced Latin square, so each condition appeared in each position equally often.</p>
+          <p class="cs__p">In every condition, the participant and co-performer heard each other through headphones. What changed was what the participant saw:</p>
+          <ul class="conditions">
+            <li>
+              <svg class="conditions__pic" viewBox="0 0 200 200" aria-hidden="true"><path d="M25 0V200M0 25H200" stroke="#dcdce1" stroke-width="1"/><path d="M50 0V200M0 50H200" stroke="#dcdce1" stroke-width="1"/><path d="M75 0V200M0 75H200" stroke="#dcdce1" stroke-width="1"/><path d="M100 0V200M0 100H200" stroke="#dcdce1" stroke-width="1"/><path d="M125 0V200M0 125H200" stroke="#dcdce1" stroke-width="1"/><path d="M150 0V200M0 150H200" stroke="#dcdce1" stroke-width="1"/><path d="M175 0V200M0 175H200" stroke="#dcdce1" stroke-width="1"/><path d="M40 94V106" stroke="#3a3a3c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 84V116" stroke="#4f86d6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M64 72V128" stroke="#3a3a3c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M76 88V112" stroke="#4f86d6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M88 64V136" stroke="#3a3a3c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 54V146" stroke="#4f86d6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M112 78V122" stroke="#3a3a3c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M124 66V134" stroke="#4f86d6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M136 86V114" stroke="#3a3a3c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M148 80V120" stroke="#4f86d6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M160 94V106" stroke="#3a3a3c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <p class="conditions__name">Audio only</p>
+              <p class="conditions__see">No visual display</p>
+            </li>
+            <li>
+              <svg class="conditions__pic" viewBox="0 0 200 200" aria-hidden="true"><path d="M25 0V200M0 25H200" stroke="#dcdce1" stroke-width="1"/><path d="M50 0V200M0 50H200" stroke="#dcdce1" stroke-width="1"/><path d="M75 0V200M0 75H200" stroke="#dcdce1" stroke-width="1"/><path d="M100 0V200M0 100H200" stroke="#dcdce1" stroke-width="1"/><path d="M125 0V200M0 125H200" stroke="#dcdce1" stroke-width="1"/><path d="M150 0V200M0 150H200" stroke="#dcdce1" stroke-width="1"/><path d="M175 0V200M0 175H200" stroke="#dcdce1" stroke-width="1"/><rect x="32" y="46" width="136" height="90" rx="4" fill="#f7f7f9" stroke="#3a3a3c" stroke-width="2"/><path d="M100 136V154M76 154H124" stroke="#3a3a3c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="100" cy="74" r="12" stroke="#3a3a3c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 135v-10q0-24 28-24t28 24v10" stroke="#3a3a3c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M88 122l12-8 12 8" stroke="#4f86d6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="100" cy="114" r="3.5" fill="#4f86d6"/></svg>
+              <p class="conditions__name">Audio + video</p>
+              <p class="conditions__see">Live video of the co-performer on a TV screen</p>
+            </li>
+            <li>
+              <svg class="conditions__pic" viewBox="0 0 200 200" aria-hidden="true"><path d="M25 0V200M0 25H200" stroke="#dcdce1" stroke-width="1"/><path d="M50 0V200M0 50H200" stroke="#dcdce1" stroke-width="1"/><path d="M75 0V200M0 75H200" stroke="#dcdce1" stroke-width="1"/><path d="M100 0V200M0 100H200" stroke="#dcdce1" stroke-width="1"/><path d="M125 0V200M0 125H200" stroke="#dcdce1" stroke-width="1"/><path d="M150 0V200M0 150H200" stroke="#dcdce1" stroke-width="1"/><path d="M175 0V200M0 175H200" stroke="#dcdce1" stroke-width="1"/><g transform="translate(100 106) scale(1.15)"><path d="M-8 -46L-34 -58V6L-8 18ZM8 -46L34 -58V6L8 18Z" fill="#f7f7f9" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round"/><path d="M-21 12V40H21V12M0 40V54M-18 54H18" stroke="#3a3a3c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M-48 -34q-8 14 0 28M48 -34q8 14 0 28" stroke="#4f86d6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-34" cy="-58" r="3.5" fill="#4f86d6"/><circle cx="34" cy="-58" r="3.5" fill="#4f86d6"/><circle cx="-8" cy="18" r="3.5" fill="#4f86d6"/><circle cx="8" cy="18" r="3.5" fill="#4f86d6"/></g></svg>
+              <p class="conditions__name">Audio + robot</p>
+              <p class="conditions__see">The robot moving, mirroring the co-performer</p>
+            </li>
+            <li>
+              <svg class="conditions__pic" viewBox="0 0 200 200" aria-hidden="true"><path d="M25 0V200M0 25H200" stroke="#dcdce1" stroke-width="1"/><path d="M50 0V200M0 50H200" stroke="#dcdce1" stroke-width="1"/><path d="M75 0V200M0 75H200" stroke="#dcdce1" stroke-width="1"/><path d="M100 0V200M0 100H200" stroke="#dcdce1" stroke-width="1"/><path d="M125 0V200M0 125H200" stroke="#dcdce1" stroke-width="1"/><path d="M150 0V200M0 150H200" stroke="#dcdce1" stroke-width="1"/><path d="M175 0V200M0 175H200" stroke="#dcdce1" stroke-width="1"/><rect x="32" y="46" width="136" height="90" rx="4" fill="#f7f7f9" stroke="#3a3a3c" stroke-width="2"/><path d="M100 136V154M76 154H124" stroke="#3a3a3c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(100 94) scale(0.62)"><path d="M-8 -46L-34 -58V6L-8 18ZM8 -46L34 -58V6L8 18Z" fill="#f7f7f9" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round"/><path d="M-21 12V40H21V12M0 40V54M-18 54H18" stroke="#3a3a3c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M-48 -34q-8 14 0 28M48 -34q8 14 0 28" stroke="#4f86d6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-34" cy="-58" r="3.5" fill="#4f86d6"/><circle cx="34" cy="-58" r="3.5" fill="#4f86d6"/><circle cx="-8" cy="18" r="3.5" fill="#4f86d6"/><circle cx="8" cy="18" r="3.5" fill="#4f86d6"/></g></svg>
+              <p class="conditions__name">Audio + animation</p>
+              <p class="conditions__see">An animated robot on a screen</p>
+            </li>
           </ul>
-          <p class="cs__p">Everyone plays the same piece at the same tempo. The order of conditions is randomized for each participant.</p>
 
-          <!-- FIGURE: study design flow diagram (no caption in write-up) -->
-          <figure class="fig">
-            <div class="fig__frame">
-              <img src="images/robot/robot-study-design.png" width="2048" height="938" loading="lazy" alt="Flow diagram of the study: recruit, warm up, clapping duet in four rounds under four display conditions, then motion capture and survey measures, then analysis">
-            </div>
-          </figure>
+          <p class="cs__eyebrow cs__eyebrow--next">measures</p>
+          <p class="cs__p">Participants wore gloves with reflective markers, and a 16-camera Qualisys motion capture system tracked both performers' hands. This recorded how closely the two stayed in sync.</p>
+          <p class="cs__p">Once a participant finished clapping across the four randomized conditions, they completed a Qualtrics survey that asked them a few questions about their musical background and had them rate statements about their perceived performance quality, timing, presence, connectedness, enjoyment, and whether they would use the setup again across the conditions. Participants also completed open-ended questions for each condition.</p>
 
-          <p class="cs__eyebrow cs__eyebrow--next">what we will measure</p>
-          <ul class="cs__list">
-            <li>We will measure what participants do. Participants wear motion capture gloves with reflective markers, and a 16-camera Qualisys motion capture system tracks both performers' hands. This shows how closely the two stay in sync.</li>
-            <li>We also want to understand their experience, so after the session, they will complete a survey that asks about each condition separately. Twelve rating questions cover performance quality, timing, presence, connectedness, enjoyment, and whether they would use the setup again. An open response asks them to describe each condition.</li>
-          </ul>
-          <p class="cs__p">I designed the survey from an extensive literature review on what makes a good duet. That review is how we decided what to measure.</p>
-
-          <p class="cs__eyebrow cs__eyebrow--next">analysis plan</p>
-          <div class="callout callout--red callout--tint callout--center callout--wide callout--after-label">
-            <p class="statement__text">Compare the four conditions on the motion capture and survey measures.</p>
-          </div>
-          <ul class="cs__list">
-            <li>Compare survey with motion capture. The survey captures how performers perceived the performance, and motion capture gives an objective measure of sync. We want to see whether what people feel matches what they do.</li>
-            <li>Run sentiment analysis on the words participants use to describe each condition.</li>
-          </ul>
+          <p class="cs__eyebrow cs__eyebrow--next">analysis</p>
+          <p class="cs__p">Our engineering students processed and analyzed the motion capture data in MATLAB to calculate the participant and partner’s clapping synchronization across different conditions. At the same time, I analyzed the Likert scale responses of the 12 survey questions in R and conducted a thematic analysis of the open-ended survey questions.</p>
         </section>
 
         <!-- what's next -->
         <section class="cs__section" id="next">
           <p class="cs__eyebrow">what's next</p>
           <ul class="cs__list">
-            <li>Run the pilot in late October 2026 and adjust the protocol and survey based on what we learn.</li>
-            <li>Run the full study in November and analyze the motion capture and survey data.</li>
             <li>Update this case study with findings once we have results.</li>
           </ul>
         </section>
@@ -177,7 +203,6 @@
             <li>Conducted literature reviews that informed the study design, the survey, and the arm prototype.</li>
             <li>Built the robot's arms with a performance arts technology student and iterated on the design with engineering and robotics students.</li>
             <li>Designed the experimental study and the post-session survey.</li>
-            <li>Preparing and running the pilot, scheduled for late October 2026.</li>
           </ul>
         </section>
 
