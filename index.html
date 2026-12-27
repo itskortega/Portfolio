@@ -67,12 +67,18 @@
   </main>
 
   <footer class="footer">
-    <p class="footer__copy">© October 2026</p>
+    <p class="footer__copy">© December 2026</p>
     <nav class="footer__links">
       <a href="mailto:kortega@umich.edu">email</a>
       <a href="https://www.linkedin.com/in/ortegakelly" target="_blank" rel="noopener">linkedin</a>
     </nav>
   </footer>
+
+  <!-- Keeps the footer month and year current -->
+  <script>
+    document.querySelector('.footer__copy').textContent = '© ' +
+      new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+  </script>
 
 </body>
 </html>
