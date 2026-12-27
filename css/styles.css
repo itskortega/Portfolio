@@ -888,3 +888,11 @@ html { scroll-padding-top: 96px; }
 .build-table td::before{content:"→ what the build needed to do"}
 .build-table td{margin-top:14px}
 }
+
+/* Robot case study: photos with captions */
+.fig__caption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--text-soft); }
+.fig--photo { margin-bottom: 32px; }
+.fig--photos { margin-top: 48px; }
+.photo-pair { margin: 0; }
+.photo-pair .fig__frame { aspect-ratio: 2 / 1; }
+.photo-pair .fig__frame img { height: 100%; object-fit: cover; }
