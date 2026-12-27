@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Lora:ital,wght@1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=5">
+  <link rel="stylesheet" href="css/styles.css?v=6">
 </head>
 <body>
 
@@ -32,15 +32,18 @@
 
       <div class="work__grid">
 
+        <div class="card-wrap">
         <a class="card" href="case-study-search.html">
           <div class="card__image">
-            <img src="images/tiles/harvard-library-search.gif" width="450" height="450" alt="Animated view of a digitized newspaper page in the Library of Congress image viewer">
+            <video src="images/tiles/harvard-library-search.mp4" poster="images/tiles/harvard-library-search-still.png" width="450" height="450" autoplay muted loop playsinline role="img" aria-label="Animated view of a digitized newspaper page in the Library of Congress image viewer"></video>
             <div class="card__pills"><span class="pill">Harvard Library</span></div>
           </div>
           <h2 class="card__title">Re-imagining Harvard Library’s Search Experience</h2>
           <p class="card__tags">usability testing · comparative evaluation · lo-fi prototyping</p>
           <p class="card__desc">I led a usability study on how users search for and find keywords within large volumes of content, then translated the findings into recommendations and wireframes for a new Harvard Library search experience.</p>
         </a>
+        <div class="card-wrap__over"><button class="pause" type="button" aria-label="Pause animation" hidden><svg class="pause__bars" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 3h3.5v12H4zM10.500 3H14v12h-3.500z"/></svg><svg class="pause__play" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 2.500v13l10.500-6.500z"/></svg></button></div>
+        </div>
 
         <a class="card" href="case-study-trust.html">
           <div class="card__image">
@@ -80,5 +83,6 @@
       new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
   </script>
 
+  <script src="js/pause-button.js"></script>
 </body>
 </html>
