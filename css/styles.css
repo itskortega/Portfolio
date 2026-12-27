@@ -896,3 +896,23 @@ html { scroll-padding-top: 96px; }
 .photo-pair { margin: 0; }
 .photo-pair .fig__frame { aspect-ratio: 2 / 1; }
 .photo-pair .fig__frame img { height: 100%; object-fit: cover; }
+
+/* Robot case study: findings charts, quote label, fixes table */
+.build-table tbody th .build-table__note { font-weight: 300; }
+.quote .quote__by{margin-top:8px;font-family:var(--sans);font-style:normal;font-size:15px;color:var(--text-soft)}
+@media(max-width:800px){.build-table--fixes tbody th::before{content:"what got in the way"!important}
+.build-table--fixes td::before{content:"→ what we’d change"!important}}
+
+.dotplot{margin:36px 0 0;max-width:var(--measure)}
+.dotplot__h{margin:0 0 14px;font-size:15px;font-weight:700}
+.dotplot ul{list-style:none;margin:0;padding:0}
+.dotplot li{display:grid;grid-template-columns:96px 1fr 44px;gap:16px;align-items:center;height:38px;font-size:15px}
+.dotplot__t{position:relative;height:100%;display:block}
+.dotplot__t i{position:absolute;left:0;top:50%;height:2px;margin-top:-1px;background:#d3d3d9}
+.dotplot__t b{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#8b8b92;box-shadow:0 0 0 2px var(--bg)}
+.is-robot .dotplot__t b{background:#FFDD55;box-shadow:0 0 0 2px #3a3a3c}
+.is-robot{font-weight:700}
+.dotplot__v{text-align:right;font-variant-numeric:tabular-nums}
+.dotplot__ax{padding:0 60px 0 112px;border:0}
+.dotplot__ax>div{position:relative;height:24px;border-top:1px solid var(--line)}
+.dotplot__ax span{position:absolute;top:6px;transform:translateX(-50%);font-size:13px;color:var(--text-soft)}

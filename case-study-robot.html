@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=3">
+  <link rel="stylesheet" href="css/styles.css?v=4">
 </head>
 <body>
 
@@ -34,7 +34,7 @@
       <dl class="cs__meta">
         <div class="meta__item">
           <dt>team</dt>
-          <dd>Robotics Student<br>Engineering Student<br>PAT Student<br>Music Student<br>2 PAT Professors<br>1 Engineering Professor</dd>
+          <dd>2 Engineering Students<br>2 Robotics Students<br>Music Student<br>2 PAT Professors<br>1 Engineering Professor</dd>
         </div>
         <div class="meta__item">
           <dt>my role</dt>
@@ -57,26 +57,17 @@
       <nav class="toc" aria-label="On this page">
         <a class="toc__back" href="index.html#work">← back to work</a>
         <ul class="toc__list">
-          <li><a href="#status">in progress</a></li>
           <li><a href="#context">context</a></li>
           <li><a href="#literature">literature review</a></li>
           <li><a href="#build">my role</a></li>
           <li><a href="#methods">study design</a></li>
+          <li><a href="#findings">findings</a></li>
           <li><a href="#next">what’s next</a></li>
           <li><a href="#contribution">contribution</a></li>
         </ul>
       </nav>
 
       <div class="cs__content">
-
-        <!-- this study is in progress -->
-        <section class="cs__section" id="status">
-          <div class="callout callout--red callout--tint callout--wide">
-            <p class="cs__p"><strong>This study is in progress</strong></p>
-            <p class="cs__p"><em>There are no findings here yet. This case study covers the question, how we built the robot and designed the study, and what I have learned working on the team so far.</em></p>
-          </div>
-
-        </section>
 
         <!-- context and goal -->
         <section class="cs__section" id="context">
@@ -208,11 +199,60 @@
           <p class="cs__p">Our engineering students processed and analyzed the motion capture data in MATLAB to calculate the participant and partner’s clapping synchronization across different conditions. At the same time, I analyzed the Likert scale responses of the 12 survey questions in R and conducted a thematic analysis of the open-ended survey questions.</p>
         </section>
 
+        <!-- findings -->
+        <section class="cs__section" id="findings"><p class="cs__eyebrow">findings</p>
+          <div class="callout callout--red callout--tint callout--center callout--wide callout--after-label"><p class="statement__text">Video won. The robot fell short, and the reasons tell us what a remote partner needs to show.</p></div>
+          <article class="block block--first">
+          <p class="block__label">finding 01</p>
+          <h3 class="block__title">People relied on visual cues most when starting the performance and coming back in after a rest.</h3>
+          <p class="cs__p">During steady clapping, all four conditions looked about the same, likely because the audio carried the beat in every condition.</p>
+          <p class="cs__p">At starts and after rests, video looked tighter, with fewer hesitant entrances. Audio only, the robot, and the animation behaved alike, and none of them showed a cue before the clap.</p>
+          <figure class="dotplot"><p class="dotplot__h">How in time people felt, average rating</p><ul>
+          <li class=""><span class="dotplot__n">Video</span><span class="dotplot__t"><i style="width:78.0%"></i><b style="left:78.0%"></b></span><span class="dotplot__v">4.12</span></li>
+          <li class=""><span class="dotplot__n">Animation</span><span class="dotplot__t"><i style="width:61.5%"></i><b style="left:61.5%"></b></span><span class="dotplot__v">3.46</span></li>
+          <li class=""><span class="dotplot__n">Audio only</span><span class="dotplot__t"><i style="width:53.0%"></i><b style="left:53.0%"></b></span><span class="dotplot__v">3.12</span></li>
+          <li class="is-robot"><span class="dotplot__n">Robot</span><span class="dotplot__t"><i style="width:53.0%"></i><b style="left:53.0%"></b></span><span class="dotplot__v">3.12</span></li>
+          </ul><div class="dotplot__ax"><div><span style="left:0%">1</span><span style="left:25%">2</span><span style="left:50%">3</span><span style="left:75%">4</span><span style="left:100%">5</span></div></div><figcaption class="fig__caption">24 participants. Rated from 1 to 5. Ratings differed across conditions (Holm-adjusted p&nbsp;&lt;&nbsp;.001).</figcaption></figure>
+          </article>
+          <article class="block ">
+          <p class="block__label">finding 02</p>
+          <h3 class="block__title">People preferred video on every measure, even though they noticed its lag.</h3>
+          <p class="cs__p">They could see their partner’s body, which made starts and restarts easy. Many noticed the lag but adjusted and still preferred it.</p>
+          <blockquote class="quote"><p>“Being able to see him made coming in so much easier.”</p><p class="quote__by">Participant 3</p></blockquote>
+          <figure class="dotplot"><p class="dotplot__h">Average rating across all six measures</p><ul>
+          <li class=""><span class="dotplot__n">Video</span><span class="dotplot__t"><i style="width:73.5%"></i><b style="left:73.5%"></b></span><span class="dotplot__v">3.94</span></li>
+          <li class=""><span class="dotplot__n">Audio only</span><span class="dotplot__t"><i style="width:57.5%"></i><b style="left:57.5%"></b></span><span class="dotplot__v">3.30</span></li>
+          <li class=""><span class="dotplot__n">Animation</span><span class="dotplot__t"><i style="width:54.0%"></i><b style="left:54.0%"></b></span><span class="dotplot__v">3.16</span></li>
+          <li class="is-robot"><span class="dotplot__n">Robot</span><span class="dotplot__t"><i style="width:47.5%"></i><b style="left:47.5%"></b></span><span class="dotplot__v">2.90</span></li>
+          </ul><div class="dotplot__ax"><div><span style="left:0%">1</span><span style="left:25%">2</span><span style="left:50%">3</span><span style="left:75%">4</span><span style="left:100%">5</span></div></div><figcaption class="fig__caption">Performance, timing, presence, connection, enjoyment, and whether they would use it again.</figcaption></figure>
+          </article>
+          <article class="block ">
+          <p class="block__label">finding 03</p>
+          <h3 class="block__title">The robot showed the clap, but not the moment before it.</h3>
+          <p class="cs__p">People found the robot fun and novel at first, and one person said it helped them start after a rest. But it was rated lowest on connection and on whether people would use it again.</p>
+          <table class="build-table build-table--fixes"><thead>
+          <tr><th scope="col">what got in the way</th><th scope="col">what we’d change</th></tr></thead><tbody>
+          <tr><th scope="row">No cue before the clap<span class="build-table__note" >Comments focused on starts and re-entries, and audio-only comments said starts were the hardest part.</span></th><td>Add a small movement before each clap, then test it</td></tr>
+          <tr><th scope="row">The motion was hard to read<span class="build-table__note" >“Too stiff to tell me anything about tempo.” 15 comments said the movement wasn’t informative, and 7 said they ignored it.</span></th><td>Find out whether the cause is the motors, the clap trigger, or timing jitter. Then try smoother motion and check that it doesn’t add delay</td></tr>
+          <tr><th scope="row">It didn’t feel like a partner<span class="build-table__note" >“Like a metronome with arms.” Whether people would use it again was its lowest score, at 1.88.</span></th><td>Give the signal partner-like cues, like a lift or a breath-like motion, and test a physical robot against an on-screen version</td></tr></tbody></table>
+          </article>
+          <div class="callout callout--red callout--tint cs__eyebrow--next"><p class="cs__eyebrow">decision: leaving out the lift</p>
+          <p class="cs__p">While we were building the robot, Evan mentioned that he usually lifts his head slightly before he claps. When he filmed himself testing the clapping composition with another person, we noticed how much breath and small motions like that helped them stay in sync. We decided not to add it because of time constraints. Afterward, participants told us that was exactly what was missing: there was “no little lift before the clap.”</p></div>
+          </section>
+          <section class="cs__section"><p class="cs__eyebrow">what we expected vs. what happened</p>
+          <p class="cs__p">We expected the robot to be the best display. As built, it didn’t beat the other conditions, but we received a lot of feedback on what was missing. Our next step is exploring what anticipatory visual cues we can add to the robot.</p>
+          </section>
+          <section class="cs__section"><p class="cs__eyebrow">what this means</p><ul class="cs__list">
+          <li>A remote music tool should show cues that arrive before the sound, such as a breath or a lift.</li>
+          <li>A display that only repeats what the audio communicates doesn’t seem to add much, so it needs to communicate other cues too.</li>
+          </ul>
+          </section>
+
         <!-- what's next -->
         <section class="cs__section" id="next">
           <p class="cs__eyebrow">what's next</p>
           <ul class="cs__list">
-            <li>Update this case study with findings once we have results.</li>
+            <li>Explore anticipatory visual cues, like a small lift before each clap, and test them with the robot.</li>
           </ul>
         </section>
 
