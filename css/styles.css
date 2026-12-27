@@ -921,10 +921,11 @@ html { scroll-padding-top: 96px; }
 .card-wrap{position:relative}
 .card__image video{display:block;width:100%;height:100%;object-fit:cover}
 .card-wrap__over{position:absolute;top:0;left:0;right:0;aspect-ratio:570/493;pointer-events:none}
-.pause{position:absolute;right:12px;bottom:12px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--bg);color:var(--text);cursor:pointer;pointer-events:auto;display:grid;place-items:center;box-shadow:0 0 0 1px rgba(58,58,60,.25)}
+.pause{position:absolute;left:12px;top:12px;width:32px;height:32px;padding:0;border:0;border-radius:4px;background:rgba(247,247,249,.88);color:var(--text);cursor:pointer;pointer-events:auto;display:grid;place-items:center}
+.pause::after{content:"";position:absolute;inset:-6px} /* invisible: keeps the tap area 44px */
 .pause[hidden]{display:none}
 .pause:hover{color:var(--blue-text)}
 .pause:focus-visible{outline:2px solid #4f86d6;outline-offset:3px}
-.pause svg{width:18px;height:18px;fill:currentColor}
+.pause svg{width:14px;height:14px;fill:currentColor}
 .pause__play,.pause.is-paused .pause__bars{display:none}
 .pause.is-paused .pause__play{display:block}
