@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
@@ -25,7 +25,7 @@
     <!-- ===== Title block ===== -->
     <section class="cs__hero">
       <figure class="cs__cover">
-        <img src="title-trust.png" width="2160" height="864" alt="A chat box reading “Can I trust this?” placed over the Harvard wordmark">
+        <img src="images/trust/title-trust.png" width="2160" height="864" alt="A chat box reading “Can I trust this?” placed over the Harvard wordmark">
       </figure>
 
       <h1 class="cs__title">Understanding Generative AI Chatbots and User Trust</h1>
@@ -73,7 +73,7 @@
         <section class="cs__section" id="summary">
           <div class="callout callout--red callout--tint callout--wide">
             <p class="cs__eyebrow">quick summary</p>
-            <p class="cs__p">Harvard Library is building its own AI chatbot for research, but it had not studied how researchers decide whether to trust a chatbot’s output. Our team ran 11 moderated contextual inquiry sessions with experienced academic researchers, then analyzed them into five insights and five recommendations. I helped shape the session guide, moderated 4 of the sessions, contributed to the analysis, and wrote the final report.</p>
+            <p class="cs__p">Harvard Library is building its own AI chatbot for research, but it had not studied how researchers decide whether to trust a chatbot’s output. Our team ran 11 moderated contextual inquiry sessions with researchers who were experienced AI chatbot users, then analyzed them into five insights and five recommendations. I helped shape the session guide, moderated 4 of the sessions, contributed to the analysis, and co-authored the final report.</p>
             <p class="cs__p">The findings answered key research questions and provided design direction for the chatbot, including inline citations with passage previews, easy access to original sources, a plain-language explainer on how the chatbot works, and a default voice that flags uncertainty.</p>
           </div>
         </section>
@@ -82,7 +82,7 @@
         <section class="cs__section" id="context">
           <p class="cs__eyebrow">context</p>
           <p class="cs__p">Generative AI chatbots are becoming a common tool in academic research, but every response from an AI chatbot raises the question of whether the output should be trusted or not.</p>
-          <p class="cs__p">The decision to trust or not trust the output ends up shaping citations, argument, and conclusions in actual academic work. As Harvard Library moves toward building its own AI chatbot for research tasks and expands its broader research agenda around AI and users, understanding what drives trust or distrust is important.</p>
+          <p class="cs__p">The decision to trust or not trust the output ends up shaping citations, argument, and conclusions in academic work. As Harvard Library moves toward building its own AI chatbot for research tasks and expands its broader research agenda around AI and users, understanding what drives trust or distrust is important.</p>
 
           <p class="cs__eyebrow cs__eyebrow--next">goal</p>
           <p class="cs__p">This was an exploratory study. Our goal was to understand <strong>how academic researchers who were experienced AI chatbot users evaluate trust in GenAI chatbot output</strong> and use the findings to inform the design of Harvard Library’s new chatbot and the direction of their future research.</p>
@@ -100,7 +100,7 @@
         <!-- methods -->
         <section class="cs__section" id="methods">
           <p class="cs__eyebrow">research methods: contextual inquiry</p>
-          <p class="cs__p">Our team ran 11 moderated contextual inquiry sessions with academic researchers who were experienced AI chatbot users (1+ years of experience using Gen AI chatbots). Each participant completed a series of realistic research tasks using their preferred chatbot, covering:</p>
+          <p class="cs__p">Our team ran 11 moderated contextual inquiry sessions with academic researchers who were experienced AI chatbot users (1+ years of experience using GenAI chatbots). Each participant completed a series of realistic research tasks using their preferred chatbot, covering:</p>
           <ul class="cs__list">
             <li>Low-stakes research</li>
             <li>High-stakes research</li>
@@ -109,12 +109,17 @@
           </ul>
           <p class="cs__p">After completing the tasks, participants answered a couple more questions about trust and their experience with AI chatbots.</p>
 
+          <div class="callout callout--red callout--tint cs__eyebrow--next">
+            <p class="cs__eyebrow">decision: structured scenarios vs. open-ended observation</p>
+            <p class="cs__p">We had participants complete a set of realistic research scenarios instead of only observing their usual work. Our questions were about how stakes, topic familiarity, and contested subject matter shift trust, and those situations are hard to observe naturally within a single session. Giving everyone the same low-stakes, high-stakes, and contested scenarios let us compare behavior across all participants. To balance the control that structured scenarios give us, we also asked each participant to complete a recent, real use case from their research.</p>
+          </div>
+
           <p class="cs__eyebrow cs__eyebrow--next">research analysis: affinity diagramming</p>
-          <p class="cs__p">Following the contextual inquiry sessions, our team used Dovetail to code the transcripts by tagging data into buckets: positive, negative, behaviors, expectation, confusion, and observation. Then, we analyzed the tagged data and observations through affinity diagramming to identify major key findings.</p>
+          <p class="cs__p">Following the contextual inquiry sessions, our team used Dovetail to code the transcripts by tagging data into buckets, such as mental models, negative trust cues, and positive trust cues. Then, we analyzed the tagged data and observations through affinity diagramming to identify major key findings.</p>
 
           <figure class="fig">
             <div class="fig__frame">
-              <img src="affinity-diagram.png" width="1740" height="568" loading="lazy" alt="Affinity diagram with clusters of colored sticky notes grouped under themes such as Mental Model, Output Format, and Model transparency">
+              <img src="images/trust/affinity-diagram.png" width="1740" height="568" loading="lazy" alt="Affinity diagram with clusters of colored sticky notes grouped under themes such as Mental Model, Output Format, and Model transparency">
             </div>
           </figure>
         </section>
@@ -151,7 +156,7 @@
             <figure class="fig">
               <div class="proto" data-w="1280" data-h="860">
                 <div class="proto__stage">
-                  <iframe class="proto__frame" src="lofi-1-answer-view.html" title="Interactive low-fidelity prototype: answer view" width="1280" height="860" loading="lazy"></iframe>
+                  <iframe class="proto__frame" src="interactive/lofi/lofi-1-answer-view.html" title="Interactive low-fidelity prototype: answer view" width="1280" height="860" loading="lazy"></iframe>
                 </div>
               </div>
             </figure>
@@ -159,7 +164,7 @@
 
           <article class="block">
             <p class="block__label">insight 02</p>
-            <h3 class="block__title">When researchers can see how an answer was produced, they trust it more and can catch problems early</h3>
+            <h3 class="block__title">When researchers can see how an answer was produced, they trust it more and can catch problems early on.</h3>
             <p class="cs__p">Watching the chatbot’s “thinking” helped participants understand how it arrived at an answer and what sources it accessed. 9 of 11 participants who used Claude or ChatGPT mentioned the live search unprompted because it showed what the chatbot was searching for and reading.</p>
             <blockquote class="quote">
               <p>“I like this feature [Claude’s live search] because it shows me what it’s looking at and I know that it’s not checking Reddit or something…sometimes if it goes to sources that are not related to my prompt, I can stop it and rewrite it.”</p>
@@ -180,7 +185,7 @@
             <figure class="fig">
               <div class="proto" data-w="1280" data-h="860">
                 <div class="proto__stage">
-                  <iframe class="proto__frame" src="lofi-2-process-view.html" title="Interactive low-fidelity prototype: process view" width="1280" height="860" loading="lazy"></iframe>
+                  <iframe class="proto__frame" src="interactive/lofi/lofi-2-process-view.html" title="Interactive low-fidelity prototype: process view" width="1280" height="860" loading="lazy"></iframe>
                 </div>
               </div>
             </figure>
@@ -188,7 +193,7 @@
 
           <article class="block">
             <p class="block__label">insight 03</p>
-            <h3 class="block__title">As stakes rise, researchers leave the chatbot and go to the source</h3>
+            <h3 class="block__title">As stakes rise, researchers leave the chatbot and go to the source.</h3>
             <ul class="cs__list">
               <li>On low-stakes tasks, most trusted without verifying.</li>
               <li>On high-stakes tasks, all participants refused to rely on it at all. This fits what our initial literature review found: trust only matters where there’s real uncertainty and vulnerability (Mayer et al.; Lee &amp; See)</li>
@@ -197,7 +202,7 @@
 
           <article class="block block--pair">
             <p class="block__label">recommendation 03</p>
-            <h3 class="block__title">Make it easy to get to the original source</h3>
+            <h3 class="block__title">Make it easy to get to the original source.</h3>
             <p class="cs__p">This recommendation routes users out of the chat when that’s what they need.</p>
             <ul class="cs__list">
               <li>Make the path fast and prominent rather than trying to hold the researcher inside the chat.</li>
@@ -209,7 +214,7 @@
 
           <article class="block">
             <p class="block__label">insight 04</p>
-            <h3 class="block__title">Researchers don’t know how the chatbot works, so they do the work of establishing trustworthy results themselves</h3>
+            <h3 class="block__title">Researchers don’t know how the chatbot works, so they do the work of establishing trustworthy results themselves.</h3>
             <p class="cs__p">Participants held a variety of beliefs about how their chatbot finds sources: it scrapes Google, neglects older papers, pulls from Reddit and social media, only uses top journals.</p>
             <blockquote class="quote">
               <p>“A PhD student could give me better sources than AI... it would only really find papers from the last 10 to 15 years... it also just neglects older, really equally needed literature or just chooses the most popular ones.”</p>
@@ -223,7 +228,7 @@
 
           <article class="block block--pair">
             <p class="block__label">recommendation 04</p>
-            <h3 class="block__title">Explain how the chatbot works and how sources are chosen</h3>
+            <h3 class="block__title">Explain how the chatbot works and how sources are chosen.</h3>
             <ul class="cs__list">
               <li>Draft a short, plain-language explainer on how the system finds and selects sources, written with the team building it so it’s accurate for Harvard’s own system.</li>
               <li>Address the beliefs participants raised most often, such as recency, source type, and journal prioritization, confirming the ones that are true and correcting the ones that aren’t.</li>
@@ -234,7 +239,7 @@
             <figure class="fig">
               <div class="proto" data-w="1280" data-h="860">
                 <div class="proto__stage">
-                  <iframe class="proto__frame" src="lofi-2b-explainer-open.html" title="Interactive low-fidelity prototype: process view with the explainer open" width="1280" height="860" loading="lazy"></iframe>
+                  <iframe class="proto__frame" src="interactive/lofi/lofi-2b-explainer-open.html" title="Interactive low-fidelity prototype: process view with the explainer open" width="1280" height="860" loading="lazy"></iframe>
                 </div>
               </div>
             </figure>
@@ -254,7 +259,7 @@
 
           <article class="block block--pair">
             <p class="block__label">recommendation 05</p>
-            <h3 class="block__title">Build the default voice to hedge and flag uncertainty</h3>
+            <h3 class="block__title">Build the default voice to hedge and flag uncertainty.</h3>
             <ul class="cs__list">
               <li>Present contested evidence explicitly (“sources disagree on this point”) instead of smoothing it into one confident-sounding answer.</li>
               <li>We can’t overdo it. Too much stops acting as a signal and can be evasive. Targeted honesty about its limitations is what matters most.</li>
@@ -295,7 +300,7 @@
             <li>Shaped the study design by providing feedback on the contextual inquiry session guide to the UX Research lead and helped narrow the research questions after the pilot.</li>
             <li>Moderated 4 of the 11 contextual inquiry sessions with academic researchers.</li>
             <li>Helped turn data into findings. I coded transcripts in Dovetail and took part in the affinity diagramming session that produced the five insights.</li>
-            <li>Wrote the final report, including the five prioritized recommendations for Harvard Library’s chatbot.</li>
+            <li>Co-authored the final report, including the five prioritized recommendations for Harvard Library’s chatbot.</li>
           </ul>
         </section>
 
@@ -309,7 +314,7 @@
 
         <a class="card" href="case-study-search.html">
           <div class="card__image">
-            <img src="harvard-library-search.gif" width="450" height="450" loading="lazy" alt="Animated view of a digitized newspaper page in the Library of Congress image viewer">
+            <img src="images/tiles/harvard-library-search.gif" width="450" height="450" loading="lazy" alt="Animated view of a digitized newspaper page in the Library of Congress image viewer">
             <div class="card__pills"><span class="pill">Harvard Library</span></div>
           </div>
           <h2 class="card__title">Re-imagining Harvard Library’s Search Experience</h2>
@@ -318,7 +323,7 @@
 
         <a class="card" href="case-study-robot.html">
           <div class="card__image">
-            <img src="robot-music-collaboration.png" width="1080" height="1080" loading="lazy" alt="Black and white hands, one holding a conductor’s baton, over a grid with motion-capture lines">
+            <img src="images/tiles/robot-music-collaboration.png" width="1080" height="1080" loading="lazy" alt="Black and white hands, one holding a conductor’s baton, over a grid with motion-capture lines">
             <div class="card__pills"><span class="pill">University of Michigan: Performing Arts Technology</span></div>
           </div>
           <h2 class="card__title">Exploring Robot-Mediated Remote Music Collaboration</h2>
