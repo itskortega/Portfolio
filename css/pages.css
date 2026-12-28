@@ -30,7 +30,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #4271b4;outline-offset:3p
 .pause span{position:absolute;left:10px;top:10px;width:24px;height:24px;background:rgba(247,247,249,.88);display:grid;place-items:center}
 .pause svg{fill:#2a2a2a}.pause__play,.pause.is-paused .pause__bars{display:none}.pause.is-paused .pause__play{display:block}
 .tap{display:none}@media(hover:none){.tap{display:inline}.point{display:none}}
-@media(min-width:900px) and (max-width:1439px){.g12>img{width:100%!important;height:auto!important}}
+/* Laptop-size screens: show the page a bit smaller so more fits, and keep the small text readable. */
+@media(min-width:900px) and (max-width:1599px){
+html{zoom:.8}
+.side{font-size:16px}.side p{width:auto!important}
+.list h2[style*="15px"],#obj-text,.note>div:first-child{font-size:16px!important}
+}
+@media(min-width:1440px) and (max-width:1599px){html{zoom:.9}}
+@media(min-width:900px) and (max-width:1160px){.g12>img{width:100%!important;height:auto!important}}
 @media(max-width:899px){
 .list{margin:0 16px!important}.bar{padding-left:16px!important;padding-right:16px!important}
 .side .stick>div{padding-left:16px!important}.side p{width:auto!important}
