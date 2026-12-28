@@ -1,0 +1,32 @@
+/* Redesigned case study pages. */
+body{margin:0;background:#f7f7f9}
+a{color:inherit;text-decoration:none}a:hover{color:#4271b4}
+a:focus-visible,button:focus-visible{outline:2px solid #4271b4;outline-offset:3px}
+.toc a.now{color:#4271b4!important;border-left-color:#4271b4!important}
+.page ul{margin:0 0 16px;padding-left:20px}.page li{margin-bottom:8px}.page li::marker{color:#4271b4}.page li ul{margin:8px 0 0}
+.card{display:block}.card:hover{color:inherit}.card:focus-visible{outline:none}
+.card:hover .pic,.card:focus-visible .pic{border-radius:18px!important;outline-color:#4f86d6!important}
+.card:hover .pill,.card:focus-visible .pill{opacity:1!important;transform:none!important}
+[id]{scroll-margin-top:96px}
+@media(prefers-reduced-motion:reduce){.pic,.pill{transition:none}}
+@media(min-width:900px){.stick{position:sticky;top:0}}
+@media(max-width:899px){.shell{display:block !important}.side{border-right:0 !important;border-bottom:1px solid #d9dae2 !important}.page{margin:0 16px !important}.g12>*{grid-column:1/-1!important}.lab{margin-bottom:12px!important}h1{font-size:34px !important}.meta{grid-template-columns:1fr 1fr !important;gap:20px 12px !important}.sum,.three,.page .qs,.more>div{grid-template-columns:1fr !important}.sum{gap:32px !important}.pair>div{grid-template-columns:1fr !important}.panel{padding:20px 18px 24px !important}.say{padding:26px 22px !important}.page .say p,.page .lead{font-size:22px !important}.page .big{font-size:22px !important}.rec .g12{margin:0 !important}.rec .lab,.gray .lab,.gray .body{padding-left:0 !important}.panel.gray{padding:20px 18px 24px !important}.bar{height:auto!important;padding:14px 16px!important}}
+.wf{grid-column:1/-1;display:block;width:100%;height:400px;border:0;margin-top:28px}
+.shot{height:auto}
+.phone,.strip,.tags{display:none}
+/* Laptop-size screens: show the page a bit smaller so more fits, and keep the small text readable. */
+@media(min-width:900px) and (max-width:1599px){html{zoom:.8}.side,.side a{font-size:16px}.page{font-size:18px!important}.page .lab,.meta dt{font-size:16px!important}.side>.stick>div:first-child a{font-size:38px}}
+@media(min-width:1440px) and (max-width:1599px){html{zoom:.9}}
+@media(max-width:899px){
+[id]{scroll-margin-top:64px}
+.side,.bar,.card .pill,.stats{display:none!important}
+.phone{display:flex;color:#68686d;padding:0 16px;font-size:15px}
+.phone a{padding:12px 0}
+.phone-nav{justify-content:space-between;border-bottom:1px solid #d9dae2}.phone-nav nav{display:flex;gap:28px}
+.phone-foot{gap:28px;border-top:1px solid #d9dae2;padding-top:8px;padding-bottom:8px}
+.strip{display:flex;gap:22px;position:sticky;top:0;z-index:3;overflow-x:auto;padding:0 16px;border-bottom:1px solid #d9dae2;background:#f7f7f9;color:#68686d;font-size:15px;white-space:nowrap;scrollbar-width:none}
+.strip a{padding:12px 0}.strip a.now{color:#4271b4;font-weight:500}
+.page{padding-top:20px!important}.page .say p.cap{font-size:15px!important}
+.card .pic img{height:auto!important;aspect-ratio:3/2}.card img[src*="robot-hands"]{object-position:12% 50%}
+.tags{display:block;margin:8px 0 20px!important;font-size:min(14px,3.4vw);color:#68686d}
+}
