@@ -9,7 +9,7 @@ var captions = [
 ['¿Dónde están los ladrones?', 'My favorite album of all time is Shakira’s 1998 Dónde Están los Ladrones. It’s a true no-skip album. It’s raw, confessional, theatrical. My favorite song from the album is Si Te Vas.'],
 ['Interior design', 'I love and am deeply inspired by beautiful things, and one way I live this out is by decorating my home. It’s taken me a long time, and it’s a never-ending project, but I wouldn’t have it any other way.'],
 ['Chicago', 'One of my favorite cities in the world. I lived there for two years, and after moving to Ann Arbor for graduate school, I miss it every day (but I will be moving back soon!). I value community, walkable cities, beach days, public transportation, beautiful buildings—all things that I found in Chicago.'],
-['Art by Ramisha Sattar', 'One of my favorite artists right now (and also Chappell Roan’s creative director?!). She’s a mixed media artist who beautifully blends her culture with collage style art, and I am inspired.'] ];
+['Art by Ramisha Sattar', 'One of my favorite artists right now (and also Chappell Roan’s creative director?!). She’s a mixed media artist who beautifully blends her culture with collage style art, and I am inspired. @mishaspice'] ];
 (function () {
   var grid = document.querySelector('.obj');
   var items = [].slice.call(grid.querySelectorAll('.ob'));
