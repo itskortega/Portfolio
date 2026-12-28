@@ -1,0 +1,29 @@
+/* The new sidebar, for case studies that still have the older design inside.
+   Phones keep the older layout. */
+.side,.bar{display:none}
+@media(min-width:900px){
+body{padding-left:296px}
+.side{display:block;position:fixed;left:0;top:0;bottom:0;width:296px;box-sizing:border-box;overflow-y:auto;border-right:1px solid #d9dae2;background:#f7f7f9;font-family:'DM Sans',system-ui,sans-serif;font-size:15px;line-height:1.5;color:#5c5c61}
+.side a{color:inherit;text-decoration:none;padding:2px 0}
+.side a:hover{color:#2c5590}
+.side a:focus-visible,.bar a:focus-visible{outline:2px solid #4271b4;outline-offset:3px}
+.side__name{padding:36px 24px 0 32px;font-family:Lora,Georgia,serif;font-style:italic;font-size:38px;line-height:1.15;white-space:nowrap;color:#3a3a3c}
+.side__links{padding:26px 24px 32px 32px}
+.side nav,.side__toc,.side__contact{display:flex;flex-direction:column;gap:4px}
+.side nav{border-bottom:1px solid #d9dae2;padding-bottom:12px;margin-bottom:12px}
+.side .side__work{color:#2c5590;font-weight:700}
+.side__toc{border-left:1px solid #d9dae2;margin:4px 0 8px}
+.side__toc a{padding-left:13px;margin-left:-1px;border-left:1px solid transparent}
+.side__toc a.now{color:#2c5590;border-left-color:#4271b4}
+.bar{display:flex;align-items:flex-end;gap:8px;position:sticky;top:0;z-index:5;height:81px;box-sizing:border-box;border-bottom:1px solid #d9dae2;background:rgba(247,247,249,.96);padding:0 32px 6px 12px;font-size:15px;line-height:1.5;color:#3a3a3c}
+.bar b{font-weight:500}
+.nav,.toc{display:none}
+.cs__hero,.cs__layout,.more{max-width:none;margin:0}
+.cs__hero{padding:32px 32px 0 12px}
+.cs__layout{display:block;padding:72px 32px 96px calc(25% + 3px)}
+.more{padding-left:12px;padding-right:32px}
+.footer{padding-left:12px;padding-right:32px}
+}
+/* Laptop-size screens: same scale as the other pages. */
+@media(min-width:900px) and (max-width:1599px){html{zoom:.8}.side{font-size:16px}}
+@media(min-width:1440px) and (max-width:1599px){html{zoom:.9}}
