@@ -1,9 +1,9 @@
 /* Redesigned case study pages. */
 body{margin:0;background:#f7f7f9}
-a{color:inherit;text-decoration:none}a:hover{color:#4271b4}
+a{color:inherit;text-decoration:none}a:hover{color:#2c5590}
 a:focus-visible,button:focus-visible{outline:2px solid #4271b4;outline-offset:3px}
-.toc a.now{color:#4271b4!important;border-left-color:#4271b4!important}
-.page ul{margin:0 0 16px;padding-left:20px}.page li{margin-bottom:8px}.page li::marker{color:#4271b4}.page li ul{margin:8px 0 0}
+.toc a.now{color:#2c5590!important;border-left-color:#4271b4!important}
+.page ul{margin:0 0 16px;padding-left:20px}.page li{margin-bottom:8px}.page li::marker{color:#2c5590}.page li ul{margin:8px 0 0}
 .card{display:block}.card:hover{color:inherit}.card:focus-visible{outline:none}
 .card:hover .pic,.card:focus-visible .pic{border-radius:18px!important;outline-color:#4f86d6!important}
 .card:hover .pill,.card:focus-visible .pill{opacity:1!important;transform:none!important}
@@ -20,13 +20,13 @@ a:focus-visible,button:focus-visible{outline:2px solid #4271b4;outline-offset:3p
 @media(max-width:899px){
 [id]{scroll-margin-top:64px}
 .side,.bar,.card .pill,.stats{display:none!important}
-.phone{display:flex;color:#68686d;padding:0 16px;font-size:15px}
+.phone{display:flex;color:#5c5c61;padding:0 16px;font-size:15px}
 .phone a{padding:12px 0}
 .phone-nav{justify-content:space-between;border-bottom:1px solid #d9dae2}.phone-nav nav{display:flex;gap:28px}
 .phone-foot{gap:28px;border-top:1px solid #d9dae2;padding-top:8px;padding-bottom:8px}
-.strip{display:flex;gap:22px;position:sticky;top:0;z-index:3;overflow-x:auto;padding:0 16px;border-bottom:1px solid #d9dae2;background:#f7f7f9;color:#68686d;font-size:15px;white-space:nowrap;scrollbar-width:none}
-.strip a{padding:12px 0}.strip a.now{color:#4271b4;font-weight:500}
+.strip{display:flex;gap:22px;position:sticky;top:0;z-index:3;overflow-x:auto;padding:0 16px;border-bottom:1px solid #d9dae2;background:#f7f7f9;color:#5c5c61;font-size:15px;white-space:nowrap;scrollbar-width:none}
+.strip a{padding:12px 0}.strip a.now{color:#2c5590;font-weight:500}
 .page{padding-top:20px!important}.page .say p.cap{font-size:15px!important}
 .card .pic img{height:auto!important;aspect-ratio:3/2}.card img[src*="robot-hands"]{object-position:12% 50%}
-.tags{display:block;margin:8px 0 20px!important;font-size:min(14px,3.4vw);color:#68686d}
+.tags{display:block;margin:8px 0 20px!important;font-size:min(14px,3.4vw);color:#5c5c61}
 }
