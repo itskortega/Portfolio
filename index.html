@@ -7,82 +7,78 @@
   <meta name="description" content="Kelly Ortega is a UX researcher improving experiences, grounded in human insight.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Lora:ital,wght@1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=7">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Lora:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/pages.css?v=1">
 </head>
 <body>
+<div class="shell" style="font-family: 'DM Sans', system-ui, sans-serif; font-size: 15px; line-height: 1.5; color: #3a3a3c; background: #f7f7f9">
+<aside class="side">
+<div class="stick">
+<div style="padding: 36px 24px 0 32px; font-family: Lora, Georgia, serif; font-style: italic; font-weight: 400; font-size: 38px; line-height: 1.15; white-space: nowrap"><a href="index.html">Kelly Ortega</a></div>
+<div style="padding: 26px 24px 32px 32px; display: flex; flex-direction: column">
+<p style="margin: 0 0 10px; color: #5c5c61; width: 223px">Kelly is a UX researcher with a background in anthropology and psychology. She's excited by emerging technologies and enjoys learning about consumer and cultural trends shaping the present and the future.</p>
+<p style="margin: 0 0 22px; color: #5c5c61; width: 223px">Currently finishing her master’s in HCI at the University of Michigan. Previous UX Research intern at Harvard.&nbsp;</p>
+<nav aria-label="Site" style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #d9dae2; padding-bottom: 12px; margin-bottom: 12px"><a href="index.html" aria-current="page" style="color: #4271b4; font-weight: 500; padding: 2px 0">work</a>	
+<a href="about.html" style="color: #68686d; padding: 2px 0">about</a></nav>
+<div style="display: flex; flex-direction: column; gap: 4px; color: #68686d"><a href="mailto:kortega@umich.edu" style="padding: 2px 0">email</a>
+<a href="https://www.linkedin.com/in/ortegakelly" target="_blank" rel="noopener" style="padding: 2px 0">linkedin</a>
+</div>
+<p style="margin: 40px 0 0; color: #5c5c61"><span class="clock"></span>chicago</p>
+</div>
+</div>
+</aside>
 
-  <header class="nav">
-    <a href="index.html" class="nav__home">home</a>
-    <nav class="nav__links">
-      <a href="#work">work</a>
-      <a href="about.html">about</a>
-    </nav>
-  </header>
+<main style="min-width: 0">
+<div class="bar stick" style="z-index: 2; height: 81px; box-sizing: border-box; border-bottom: 1px solid #d9dae2; background: rgba(247,247,249,.94); padding: 0 32px 6px 12px; display: flex; justify-content: space-between; align-items: flex-end; gap: 8px 24px">
+<span style="font-weight: 500">featured work</span>
 
-  <main>
-    <section class="hero">
-      <h1 class="hero__name">Kelly Ortega</h1>
-      <p class="hero__tagline">UX researcher improving experiences, grounded in human insight.</p>
-      <p class="hero__role">previous ux research intern @ harvard library</p>
-    </section>
+</div>
 
-    <section class="work" id="work">
-      <p class="work__label">featured work</p>
+<div class="list" style="padding: 32px 0 0; margin: 0 32px 0 12px">
+<h1 id="work" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0">Kelly Ortega, UX researcher</h1>
 
-      <div class="work__grid">
+<article class="card-wrap" style="position: relative; margin-bottom: 84px">
+<a class="card" href="case-study-search.html">
+<div class="pic" style="position: relative; overflow: hidden; background: #f0f0f0">
+<video autoplay loop muted playsinline poster="images/tiles/harvard-library-search-still.png" aria-label="Animated view zooming into a digitized newspaper page, with the searched words highlighted in red" style="display: block; width: 100%; height: 465px; object-fit: cover"><source src="images/tiles/harvard-library-search.mp4" type="video/mp4"></video>
+<div class="pill" style="position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; flex-wrap: wrap; gap: 8px"><span class="tag">usability testing</span><span class="tag">competitive analysis</span><span class="tag">lo-fi prototyping</span></div>
+</div>
+<h2 style="margin: 0; padding-top: 20px; font-weight: 400; font-size: 32px; line-height: 1.2">Re-imagining Harvard Library’s Search Experience</h2>
 
-        <div class="card-wrap">
-        <a class="card" href="case-study-search.html">
-          <div class="card__image">
-            <video src="images/tiles/harvard-library-search.mp4" poster="images/tiles/harvard-library-search-still.png" width="450" height="450" autoplay muted loop playsinline role="img" aria-label="Animated view of a digitized newspaper page in the Library of Congress image viewer"></video>
-            <div class="card__pills"><span class="pill">Harvard Library</span></div>
-          </div>
-          <h2 class="card__title">Re-imagining Harvard Library’s Search Experience</h2>
-          <p class="card__tags">usability testing · comparative evaluation · lo-fi prototyping</p>
-          <p class="card__desc">I led a usability study on how users search for and find keywords within large volumes of content, then translated the findings into recommendations and wireframes for a new Harvard Library search experience.</p>
-        </a>
-        <div class="card-wrap__over"><button class="pause" type="button" aria-label="Pause animation" hidden><svg class="pause__bars" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3h1.6v12H5zM11.4 3H13v12h-1.6z"/></svg><svg class="pause__play" viewBox="0 0 18 18" aria-hidden="true"><path d="M5.500 3.500v11l8.500-5.500z"/></svg></button></div>
-        </div>
+<p style="margin: 14px 0 0; color: #5c5c61; font-weight: 300; font-size: 20px; line-height: 1.5">I led a usability study on how people search for keywords inside huge collections, turned into six recommendations and wireframes for a new search.</p>
+</a>
+<button type="button" class="pause" hidden aria-label="Pause animation"><span><svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path class="pause__bars" d="M2 1h1.5v8H2zM6.5 1H8v8H6.5z"></path><path class="pause__play" d="M2 1l7 4-7 4z"></path></svg></span></button>
+</article>
 
-        <a class="card" href="case-study-trust.html">
-          <div class="card__image">
-            <img src="images/tiles/ai-chatbot-trust.png" width="1080" height="1080" alt="A chat box reading “Can I trust this?” placed over the Harvard wordmark">
-            <div class="card__pills"><span class="pill">Harvard Library</span></div>
-          </div>
-          <h2 class="card__title">Understanding Generative AI Chatbots and User Trust</h2>
-          <p class="card__tags">contextual inquiry · affinity diagramming</p>
-          <p class="card__desc">Our team conducted contextual inquiries with researchers to learn when and why they trust an AI chatbot's responses, informing the future research and design of Harvard's AI chatbot.</p>
-        </a>
+<article style="position: relative; margin-bottom: 84px">
+<a class="card" href="case-study-trust.html">
+<div class="pic" style="position: relative; overflow: hidden; background: #f0f0f0">
+<img src="images/tiles/trust-wide.jpg" alt="A chat box reading “Can I trust this?” placed over the Harvard wordmark" style="display: block; width: 100%; height: 465px; object-fit: cover">
+<div class="pill" style="position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; flex-wrap: wrap; gap: 8px"><span class="tag">contextual inquiry</span><span class="tag">affinity diagramming</span></div>
+</div>
+<h2 style="margin: 0; padding-top: 20px; font-weight: 400; font-size: 32px; line-height: 1.2">Understanding Generative AI Chatbots and User Trust</h2>
 
-        <a class="card" href="case-study-robot.html">
-          <div class="card__image">
-            <img src="images/tiles/robot-music-collaboration.png" width="1080" height="1080" loading="lazy" alt="Black and white hands, one holding a conductor’s baton, over a grid with motion-capture lines">
-            <div class="card__pills"><span class="pill">University of Michigan: Performing Arts Technology</span></div>
-          </div>
-          <h2 class="card__title">Exploring Robot-Mediated Remote Music Collaboration</h2>
-          <p class="card__tags">mixed methods research · survey design · motion capture</p>
-          <p class="card__desc">We created a robot to facilitate remote music collaboration and designed an experimental study testing whether it helps musicians in different rooms perform a duet together, along with a survey measuring its impact on social connectedness, synchronization, presence, and performance.</p>
-        </a>
+<p style="margin: 14px 0 0; color: #5c5c61; font-weight: 300; font-size: 20px; line-height: 1.5">Our team conducted contextual inquiry sessions to understand when and why researchers trust an AI chatbot’s answers, informing the future research and design of Harvard's AI chatbot.</p>
+</a>
+</article>
 
-      </div>
-    </section>
-  </main>
+<article style="position: relative; margin-bottom: 84px">
+<a class="card" href="case-study-robot.html">
+<div class="pic" style="position: relative; overflow: hidden; background: #f0f0f0">
+<img src="images/tiles/robot-hands.jpg" alt="Black and white hands, one clapping and one holding a conductor’s baton, over a grid with motion-capture lines" style="display: block; width: 100%; height: 465px; object-fit: cover">
+<div class="pill" style="position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; flex-wrap: wrap; gap: 8px"><span class="tag">mixed methods</span><span class="tag">survey design</span><span class="tag">motion capture</span></div>
+</div>
+<h2 style="margin: 0; padding-top: 20px; font-weight: 400; font-size: 32px; line-height: 1.2">Exploring Robot-Mediated Remote Music Collaboration</h2>
 
-  <footer class="footer">
-    <p class="footer__copy">© December 2026</p>
-    <nav class="footer__links">
-      <a href="mailto:kortega@umich.edu">email</a>
-      <a href="https://www.linkedin.com/in/ortegakelly" target="_blank" rel="noopener">linkedin</a>
-    </nav>
-  </footer>
+<p style="margin: 14px 0 0; color: #5c5c61; font-weight: 300; font-size: 20px; line-height: 1.5">We created a robot to facilitate remote music collaboration and designed an experimental study testing whether it helps musicians in different rooms perform a duet together, along with a survey measuring its impact on social connectedness, synchronization, presence, and performance.</p>
+</a>
+</article>
+</div>
 
-  <!-- Keeps the footer month and year current -->
-  <script>
-    document.querySelector('.footer__copy').textContent = '© ' +
-      new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
-  </script>
 
-  <script src="js/pause-button.js"></script>
+</main>
+</div>
+<script src="js/clock.js"></script>
+<script src="js/pause-button.js"></script>
 </body>
 </html>
