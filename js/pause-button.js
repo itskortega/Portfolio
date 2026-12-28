@@ -6,7 +6,7 @@ document.querySelectorAll('.card-wrap').forEach(function (wrap) {
   var video = wrap.querySelector('video');
   var button = wrap.querySelector('.pause');
   var still = video.getAttribute('poster');
-  var moving = 'images/tiles/harvard-library-search.webp';
+  var moving = video.getAttribute('data-moving') || 'images/tiles/harvard-library-search.webp';
   var picture = null;
   var paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
