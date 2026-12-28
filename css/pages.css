@@ -32,11 +32,13 @@ a:focus-visible,button:focus-visible{outline:2px solid #4271b4;outline-offset:3p
 .tap{display:none}@media(hover:none){.tap{display:inline}.point{display:none}}
 /* Laptop-size screens: show the page a bit smaller so more fits, and keep the small text readable. */
 @media(min-width:900px) and (max-width:1599px){
-html{zoom:.8}
+html{zoom:.8;--z:.8}
 .side{font-size:16px}.side p{width:auto!important}
 .list h2[style*="15px"],#obj-text,.note>div:first-child{font-size:16px!important}
 }
-@media(min-width:1440px) and (max-width:1599px){html{zoom:.9}}
+@media(min-width:1440px) and (max-width:1599px){html{zoom:.9;--z:.9}}
+/* Shorter object rows on short screens, so the captions are visible without scrolling. */
+@media(min-width:900px){.obj{grid-auto-rows:clamp(120px,calc((100vh / var(--z,1) - 168px) / 4),187px)}}
 @media(min-width:900px) and (max-width:1160px){.g12>img{width:100%!important;height:auto!important}}
 @media(max-width:899px){
 .list{margin:0 16px!important}.bar{padding-left:16px!important;padding-right:16px!important}
