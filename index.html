@@ -8,22 +8,25 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Lora:ital@1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/pages.css?v=3">
+  <link rel="stylesheet" href="css/pages.css?v=4">
 </head>
 <body>
 <div class="shell" style="font-family: 'DM Sans', system-ui, sans-serif; font-size: 15px; line-height: 1.5; color: #3a3a3c; background: #f7f7f9">
+<header class="phone phone-nav"><a href="index.html">home</a>
+<nav aria-label="Menu"><a href="index.html#work">work</a>
+<a href="about.html">about</a></nav></header>
 <aside class="side">
 <div class="stick">
 <div style="padding: 36px 24px 0 32px; font-family: Lora, Georgia, serif; font-style: italic; font-weight: 400; font-size: 38px; line-height: 1.15; white-space: nowrap"><a href="index.html">Kelly Ortega</a></div>
 <div style="padding: 26px 24px 32px 32px; display: flex; flex-direction: column">
 <p style="margin: 0 0 10px; color: #5c5c61; width: 223px">Kelly is a UX researcher with a background in anthropology and psychology. She's excited by emerging technologies and enjoys learning about consumer and cultural trends shaping the present and the future.</p>
 <p style="margin: 0 0 22px; color: #5c5c61; width: 223px">Currently finishing her master’s in HCI at the University of Michigan. Previous UX Research intern at Harvard.&nbsp;</p>
-<nav aria-label="Site" style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #d9dae2; padding-bottom: 12px; margin-bottom: 12px"><a href="index.html" aria-current="page" style="color: #4271b4; font-weight: 500; padding: 2px 0">work</a>	
+<nav class="desk" aria-label="Site" style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #d9dae2; padding-bottom: 12px; margin-bottom: 12px"><a href="index.html" aria-current="page" style="color: #4271b4; font-weight: 500; padding: 2px 0">work</a>	
 <a href="about.html" style="color: #68686d; padding: 2px 0">about</a></nav>
-<div style="display: flex; flex-direction: column; gap: 4px; color: #68686d"><a href="mailto:kortega@umich.edu" style="padding: 2px 0">email</a>
+<div class="desk" style="display: flex; flex-direction: column; gap: 4px; color: #68686d"><a href="mailto:kortega@umich.edu" style="padding: 2px 0">email</a>
 <a href="https://www.linkedin.com/in/ortegakelly" target="_blank" rel="noopener" style="padding: 2px 0">linkedin</a>
 </div>
-<p style="margin: 40px 0 0; color: #5c5c61"><span class="clock"></span>chicago</p>
+<p class="time" style="margin: 40px 0 0; color: #5c5c61"><span class="clock"></span>chicago</p>
 </div>
 </div>
 </aside>
@@ -76,6 +79,8 @@
 </div>
 
 
+<footer class="phone phone-foot"><a href="mailto:kortega@umich.edu">email</a>
+<a href="https://www.linkedin.com/in/ortegakelly" target="_blank" rel="noopener">linkedin</a></footer>
 </main>
 </div>
 <script src="js/clock.js"></script>

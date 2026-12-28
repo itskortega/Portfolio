@@ -29,6 +29,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #4271b4;outline-offset:3p
 .pause[hidden]{display:none}
 .pause span{position:absolute;left:10px;top:10px;width:24px;height:24px;background:rgba(247,247,249,.88);display:grid;place-items:center}
 .pause svg{fill:#2a2a2a}.pause__play,.pause.is-paused .pause__bars{display:none}.pause.is-paused .pause__play{display:block}
+.phone{display:none}
+/* Touch screens have no hover, so photo captions sit under the photo as plain text. */
+@media(hover:none){.photo .pill{position:static!important;max-width:none!important;margin-top:8px;padding:0!important;border-radius:0!important;background:none!important}}
 .tap{display:none}@media(hover:none){.tap{display:inline}.point{display:none}}
 /* Laptop-size screens: show the page a bit smaller so more fits, and keep the small text readable. */
 @media(min-width:900px) and (max-width:1599px){
@@ -44,8 +47,16 @@ html{zoom:.8;--z:.8}
 .list{margin:0 16px!important}.bar{padding-left:16px!important;padding-right:16px!important}
 .side .stick>div{padding-left:16px!important}.side p{width:auto!important}
 .card .pic img,.card .pic video{height:auto!important;aspect-ratio:3/2}
+.card img[src*="robot-hands"]{object-position:12% 50%}
 .card h2{font-size:26px!important}.card h2+p{font-size:17px!important}
-.tag{padding:8px 12px;font-size:14px}
+.pic .pill{left:8px!important;right:8px!important;bottom:8px!important;gap:5px!important}
+.tag{padding:5px 9px;border-radius:12px;font-size:12px}
+.desk{display:none!important}.time{margin-top:0!important}
+.phone{display:flex;color:#68686d;padding:0 16px}
+.phone a{padding:12px 0}.phone a[aria-current]{color:#4271b4;font-weight:500}
+.phone-nav{justify-content:space-between;border-bottom:1px solid #d9dae2}.phone-nav nav{display:flex;gap:28px}
+.phone-foot{gap:28px;border-top:1px solid #d9dae2;padding-top:8px;padding-bottom:8px}
+.g12>img{width:200px!important;height:auto!important}
 .obj{grid-auto-rows:auto!important}
 .g12 [style*="180px"]{grid-template-columns:1fr!important;row-gap:2px!important}
 .obj>.note{position:sticky;top:0;z-index:1;min-height:270px}
