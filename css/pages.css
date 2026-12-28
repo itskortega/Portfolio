@@ -51,7 +51,7 @@ html{zoom:.8;--z:.8}
 .card h2{font-size:26px!important}.card h2~p:last-child{font-size:17px!important}
 .card .pill{display:none!important}
 .tags span{white-space:nowrap}
-.tags{display:block;margin:8px 0 0;font-size:14px;color:#68686d}
+.tags{display:block;margin:8px 0 0;font-size:min(14px,3.4vw);white-space:nowrap;color:#68686d}
 .desk{display:none!important}.time{display:none}.side p{margin-bottom:10px!important}.side .stick>div:last-child{padding-bottom:22px!important}
 .phone{display:flex;color:#68686d;padding:0 16px}
 .phone a{padding:12px 0}.phone a[aria-current]{color:#4271b4;font-weight:500}
